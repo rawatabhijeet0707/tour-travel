@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Build output
+dist/
+
+# Uploads (keep directory structure but ignore files)
+backend/public/uploads/*
+!backend/public/uploads/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Flutter
+travgo_app/build/
+travgo_app/.dart_tool/
+travgo_app/.flutter-plugins
+travgo_app/.flutter-plugins-dependencies
+
+# Netlify
+.netlify/
+
+# Logs
+*.log
