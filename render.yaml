@@ -26,5 +26,7 @@ services:
         sync: false
       - key: DB_NAME
         sync: false
+      - key: DB_SSL
+        value: "true"
       - key: FRONTEND_URL
         value: https://tour-travel-frontend.netlify.app
